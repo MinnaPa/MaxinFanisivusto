@@ -21,6 +21,11 @@ h1, h2 {
     font-family: 'Quicksand', sans-serif;
 }
 
+/* Tekstien kappalevälit */
+p {
+    margin-bottom: 1.5rem;
+}
+
 /* Rento käsinkirjoitettu korostus esim. kuvateksteihin (Dekko) */
 .fun-text, figcaption {
     font-family: 'Dekko', cursive;
@@ -179,6 +184,60 @@ button:focus-visible,
     .intro {
         margin: 40px 10px; 
     }
+}
+
+/* Galleria-osio */
+
+
+
+
+
+/* Hoito-ohjeet -osio */
+
+.hoito-ohjeet {
+    max-width: 1000px;
+    margin: 48px auto;
+    padding: 40px 24px 64px;
+    background-color: var(--card-sand);
+    border-radius: 12px;
+}
+
+.hoito-navi p {
+    margin-bottom: 0;
+}
+
+.hoito-navi {
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.section-button {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: var(--primary-petrol);
+    color: var(--text-light);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 0.5rem;
+}
+
+.section-button:hover {
+    background-color: var(--harness-turquoise);
+}
+
+.hoito-ohjeet > div {
+    scroll-margin-top: 100px;
+}
+
+#terveiset a {
+    color: var(--warm-caramel);
+}
+
+#terveiset a:hover {
+    color: var(--harness-turquoise);
 }
 
 /* Yhteystieto-osion tyylit */
