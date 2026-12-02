@@ -315,3 +315,62 @@ button:focus-visible,
     border-radius: 50%;
 }
 
+/* KUVAGALLERIA */
+.galleria-osio {
+    text-align: center;
+}
+
+.galleria-esittely {
+    max-width: 650px;
+    margin: 0 auto 36px;
+}
+
+.galleria-ruudukko {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.galleriakortti {
+    margin: 0;
+    background-color: var(--card-sand);
+    border: 2px solid var(--harness-turquoise);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.galleriakortti:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(15, 76, 92, 0.15);
+}
+
+.galleriakortti img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+}
+
+.galleriakortti figcaption {
+    padding: 12px 16px;
+    color: var(--text-dark);
+    background-color: var(--card-sand);
+}
+
+/* Tabletti: 2 saraketta */
+@media (max-width: 900px) {
+    .galleria-ruudukko {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobiili: 1 sarake */
+@media (max-width: 600px) {
+    .galleria-ruudukko {
+        grid-template-columns: 1fr;
+    }
+}
