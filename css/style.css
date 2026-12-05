@@ -135,7 +135,7 @@ button:focus-visible,
     background-color: var(--card-sand);
     color: var(--text-dark);
     padding: 48px 40px 140px 40px;
-    background-image: url("../images/hero-kuva-4032x2268.jpg");
+    background-image: url("../images/hero.jpg");
     background-size: cover;
     background-position: center 60%;
 }
